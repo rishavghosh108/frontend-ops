@@ -1,0 +1,137 @@
+[2025-11-04 03:01:55 +0530] [42884] [INFO] server: nworkers_changed is called with new_value: 1 old_value: None
+[2025-11-04 03:01:55 +0530] [42884] [INFO] Starting gunicorn 23.0.0
+[2025-11-04 03:01:55 +0530] [42884] [INFO] Listening at: http://127.0.0.1:8080 (42884)
+[2025-11-04 03:01:55 +0530] [42884] [INFO] Using worker: sync
+[2025-11-04 03:01:55 +0530] [42884] [INFO] Server is ready. Spawning workers
+[2025-11-04 03:01:55 +0530] [42885] [INFO] Booting worker with pid: 42885
+[2025-11-04 03:01:55 +0530] [42885] [INFO] Worker spawned (pid: 42885)
+[2025-11-04 03:02:34 +0530] [42884] [INFO] Handling signal: int
+[2025-11-04 03:02:34 +0530] [42885] [INFO] Worker exiting (pid: 42885)
+[2025-11-04 03:02:34 +0530] [42885] [INFO] server: worker_exit is called
+[2025-11-04 03:02:34 +0530] [42885] [INFO] worker: worker_exit is called
+[2025-11-04 03:02:34 +0530] [42884] [INFO] server: child_exit is called
+[2025-11-04 03:02:34 +0530] [42884] [INFO] worker: child_exit is called
+[2025-11-04 03:02:34 +0530] [42884] [INFO] Shutting down: Master
+[2025-11-04 03:02:34 +0530] [42884] [INFO] server: on_exit is called
+[2025-11-04 03:02:40 +0530] [43000] [INFO] server: nworkers_changed is called with new_value: 1 old_value: None
+[2025-11-04 03:02:40 +0530] [43000] [INFO] Starting gunicorn 23.0.0
+[2025-11-04 03:02:40 +0530] [43000] [INFO] Listening at: http://127.0.0.1:8080 (43000)
+[2025-11-04 03:02:40 +0530] [43000] [INFO] Using worker: sync
+[2025-11-04 03:02:40 +0530] [43000] [INFO] Server is ready. Spawning workers
+[2025-11-04 03:02:40 +0530] [43001] [INFO] Booting worker with pid: 43001
+[2025-11-04 03:02:40 +0530] [43001] [INFO] Worker spawned (pid: 43001)
+[2025-11-04 03:03:02 +0530] [43000] [INFO] Handling signal: int
+[2025-11-04 03:03:02 +0530] [43001] [INFO] worker received INT or QUIT signal
+[2025-11-04 03:03:02 +0530] [43001] [INFO] worker received INT or QUIT signal
+[2025-11-04 03:03:02 +0530] [43001] [INFO] Worker exiting (pid: 43001)
+[2025-11-04 03:03:02 +0530] [43001] [INFO] server: worker_exit is called
+[2025-11-04 03:03:02 +0530] [43001] [INFO] worker: worker_exit is called
+[2025-11-04 03:03:02 +0530] [43000] [INFO] server: child_exit is called
+[2025-11-04 03:03:02 +0530] [43000] [INFO] worker: child_exit is called
+[2025-11-04 03:03:02 +0530] [43000] [INFO] Shutting down: Master
+[2025-11-04 03:03:02 +0530] [43000] [INFO] server: on_exit is called
+[2025-11-04 03:03:11 +0530] [43180] [INFO] server: nworkers_changed is called with new_value: 1 old_value: None
+[2025-11-04 03:03:11 +0530] [43180] [INFO] Starting gunicorn 23.0.0
+[2025-11-04 03:03:11 +0530] [43180] [INFO] Listening at: http://127.0.0.1:8080 (43180)
+[2025-11-04 03:03:11 +0530] [43180] [INFO] Using worker: sync
+[2025-11-04 03:03:11 +0530] [43180] [INFO] Server is ready. Spawning workers
+[2025-11-04 03:03:11 +0530] [43181] [INFO] Booting worker with pid: 43181
+[2025-11-04 03:03:11 +0530] [43181] [INFO] Worker spawned (pid: 43181)
+[2025-11-04 03:03:19 +0530] [43180] [INFO] Handling signal: winch
+[2025-11-04 03:03:39 +0530] [43180] [INFO] Handling signal: int
+[2025-11-04 03:03:39 +0530] [43181] [INFO] worker received INT or QUIT signal
+[2025-11-04 03:03:39 +0530] [43181] [INFO] worker received INT or QUIT signal
+[2025-11-04 03:03:39 +0530] [43181] [INFO] Worker exiting (pid: 43181)
+[2025-11-04 03:03:39 +0530] [43181] [INFO] server: worker_exit is called
+[2025-11-04 03:03:39 +0530] [43181] [INFO] worker: worker_exit is called
+[2025-11-04 03:03:39 +0530] [43180] [INFO] server: child_exit is called
+[2025-11-04 03:03:39 +0530] [43180] [INFO] worker: child_exit is called
+[2025-11-04 03:03:39 +0530] [43180] [INFO] Shutting down: Master
+[2025-11-04 03:03:39 +0530] [43180] [INFO] server: on_exit is called
+[2025-11-04 03:23:01 +0530] [43629] [INFO] server: nworkers_changed is called with new_value: 1 old_value: None
+[2025-11-04 03:23:01 +0530] [43629] [INFO] Starting gunicorn 23.0.0
+[2025-11-04 03:23:01 +0530] [43629] [INFO] Listening at: http://127.0.0.1:8080 (43629)
+[2025-11-04 03:23:01 +0530] [43629] [INFO] Using worker: sync
+[2025-11-04 03:23:01 +0530] [43629] [INFO] Server is ready. Spawning workers
+[2025-11-04 03:23:01 +0530] [43632] [INFO] Booting worker with pid: 43632
+[2025-11-04 03:23:01 +0530] [43632] [INFO] Worker spawned (pid: 43632)
+[2025-11-04 03:23:01 +0530] [43632] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/Users/apple/Desktop/frontend-vps/.venv/lib/python3.13/site-packages/gunicorn/arbiter.py", line 608, in spawn_worker
+    worker.init_process()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/apple/Desktop/frontend-vps/.venv/lib/python3.13/site-packages/gunicorn/workers/base.py", line 135, in init_process
+    self.load_wsgi()
+    ~~~~~~~~~~~~~~^^
+  File "/Users/apple/Desktop/frontend-vps/.venv/lib/python3.13/site-packages/gunicorn/workers/base.py", line 147, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ~~~~~~~~~~~~~^^
+  File "/Users/apple/Desktop/frontend-vps/.venv/lib/python3.13/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ~~~~~~~~~^^
+  File "/Users/apple/Desktop/frontend-vps/.venv/lib/python3.13/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/Users/apple/Desktop/frontend-vps/.venv/lib/python3.13/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/apple/Desktop/frontend-vps/.venv/lib/python3.13/site-packages/gunicorn/util.py", line 370, in import_app
+    mod = importlib.import_module(module)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/apple/Desktop/frontend-vps/application/server.py", line 3, in <module>
+    from application import models  # Ensure models are imported for migrations
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/apple/Desktop/frontend-vps/application/models/__init__.py", line 1, in <module>
+    from tokens import Token, TokenType
+ModuleNotFoundError: No module named 'tokens'
+[2025-11-04 03:23:01 +0530] [43632] [INFO] Worker exiting (pid: 43632)
+[2025-11-04 03:23:01 +0530] [43632] [INFO] server: worker_exit is called
+[2025-11-04 03:23:01 +0530] [43632] [INFO] worker: worker_exit is called
+[2025-11-04 03:23:01 +0530] [43629] [ERROR] Worker (pid:43632) exited with code 3
+[2025-11-04 03:23:01 +0530] [43629] [INFO] server: worker_exit is called
+[2025-11-04 03:23:01 +0530] [43629] [INFO] worker: worker_exit is called
+[2025-11-04 03:23:01 +0530] [43629] [ERROR] Shutting down: Master
+[2025-11-04 03:23:01 +0530] [43629] [ERROR] Reason: Worker failed to boot.
+[2025-11-04 03:23:01 +0530] [43629] [INFO] server: on_exit is called
+[2025-11-04 03:27:02 +0530] [44449] [INFO] server: nworkers_changed is called with new_value: 1 old_value: None
+[2025-11-04 03:27:02 +0530] [44449] [INFO] Starting gunicorn 23.0.0
+[2025-11-04 03:27:02 +0530] [44449] [INFO] Listening at: http://127.0.0.1:8080 (44449)
+[2025-11-04 03:27:02 +0530] [44449] [INFO] Using worker: sync
+[2025-11-04 03:27:02 +0530] [44449] [INFO] Server is ready. Spawning workers
+[2025-11-04 03:27:02 +0530] [44450] [INFO] Booting worker with pid: 44450
+[2025-11-04 03:27:02 +0530] [44450] [INFO] Worker spawned (pid: 44450)
+[2025-11-04 03:27:46 +0530] [44449] [INFO] Handling signal: int
+[2025-11-04 03:27:46 +0530] [44450] [INFO] worker received INT or QUIT signal
+[2025-11-04 03:27:46 +0530] [44450] [INFO] worker received INT or QUIT signal
+[2025-11-04 03:27:46 +0530] [44450] [INFO] Worker exiting (pid: 44450)
+[2025-11-04 03:27:46 +0530] [44450] [INFO] server: worker_exit is called
+[2025-11-04 03:27:46 +0530] [44450] [INFO] worker: worker_exit is called
+[2025-11-04 03:27:46 +0530] [44449] [INFO] server: child_exit is called
+[2025-11-04 03:27:46 +0530] [44449] [INFO] worker: child_exit is called
+[2025-11-04 03:27:46 +0530] [44449] [INFO] Shutting down: Master
+[2025-11-04 03:27:46 +0530] [44449] [INFO] server: on_exit is called
+[2025-11-04 03:27:49 +0530] [44546] [INFO] server: nworkers_changed is called with new_value: 1 old_value: None
+[2025-11-04 03:27:49 +0530] [44546] [INFO] Starting gunicorn 23.0.0
+[2025-11-04 03:27:49 +0530] [44546] [INFO] Listening at: http://127.0.0.1:8080 (44546)
+[2025-11-04 03:27:49 +0530] [44546] [INFO] Using worker: sync
+[2025-11-04 03:27:49 +0530] [44546] [INFO] Server is ready. Spawning workers
+[2025-11-04 03:27:49 +0530] [44547] [INFO] Booting worker with pid: 44547
+[2025-11-04 03:27:49 +0530] [44547] [INFO] Worker spawned (pid: 44547)
+[2025-11-04 03:28:20 +0530] [44546] [INFO] Handling signal: int
+[2025-11-04 03:28:20 +0530] [44547] [INFO] worker received INT or QUIT signal
+[2025-11-04 03:28:20 +0530] [44547] [INFO] worker received INT or QUIT signal
+[2025-11-04 03:28:20 +0530] [44547] [INFO] Worker exiting (pid: 44547)
+[2025-11-04 03:28:20 +0530] [44547] [INFO] server: worker_exit is called
+[2025-11-04 03:28:20 +0530] [44547] [INFO] worker: worker_exit is called
+[2025-11-04 03:28:20 +0530] [44546] [INFO] server: child_exit is called
+[2025-11-04 03:28:20 +0530] [44546] [INFO] worker: child_exit is called
+[2025-11-04 03:28:20 +0530] [44546] [INFO] Shutting down: Master
+[2025-11-04 03:28:20 +0530] [44546] [INFO] server: on_exit is called
